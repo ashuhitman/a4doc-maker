@@ -5,10 +5,10 @@ import TemplateCard from "../components/landing/TemplateCard";
 
 function HomePage() {
     return (
-        <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-amber-50">
+        <div className="flex min-h-screen flex-col bg-slate-50 bg-gradient-to-br from-indigo-50 via-white to-amber-50">
             <Navbar />
 
-            <main>
+            <main className="flex-1">
                 {/* Compact Hero */}
                 <section className="mx-auto max-w-5xl px-4 pb-7 pt-10 text-center sm:px-6 sm:pt-12">
                     <div className="inline-flex items-center gap-1.5 rounded-full border border-indigo-100 bg-white/80 px-3 py-1.5 text-xs font-medium text-indigo-600 shadow-sm">
@@ -28,11 +28,11 @@ function HomePage() {
                 {/* Templates */}
                 <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
                     <div className="flex flex-wrap justify-center gap-5">
-                        <TemplateCard
+                        {/* <TemplateCard
                             title="Text Document"
                             description="Create a structured A4 document."
                             type="text"
-                        />
+                        /> */}
 
                         <TemplateCard
                             title="Image Grid"
@@ -58,7 +58,7 @@ function HomePage() {
             </main>
 
             {/* Footer */}
-            <footer className="border-t border-slate-200/80 bg-white/70">
+            <footer className="border-t border-slate-200/80 bg-white/70 mt-auto">
                 <div className="mx-auto flex max-w-6xl flex-col items-center px-4 py-5 text-center">
                     <p className="text-xs text-slate-400">
                         Your documents stay in your browser and are never stored.
